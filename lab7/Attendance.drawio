@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="pair" name="Student and attendance">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1160" pageHeight="560" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lab" value="LAB 7    /    UML CLASS DIAGRAM" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=13;fontStyle=1;fontColor=#106D60;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="60" y="36" width="960" height="22" />
+        </mxCell>
+        <mxCell id="title" value="Student attendance" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=32;fontStyle=1;fontColor=#153452;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="60" y="66" width="1000" height="50" />
+        </mxCell>
+        <mxCell id="subtitle" value="A student can have zero or more attendance records." style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=17;fontStyle=0;fontColor=#38506A;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="60" y="119" width="1030" height="30" />
+        </mxCell>
+        <mxCell id="Student" value="Student" style="swimlane;html=0;startSize=44;collapsible=0;strokeWidth=1.5;strokeColor=#234877;fillColor=#234877;swimlaneFillColor=#F3F7FF;fontColor=#FFFFFF;fontSize=18;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="210" y="239" width="220" height="122" />
+        </mxCell>
+        <mxCell id="Student0" value="- id : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Student" vertex="1">
+          <mxGeometry as="geometry" x="10" y="54" width="200" height="25" />
+        </mxCell>
+        <mxCell id="Student1" value="- name : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Student" vertex="1">
+          <mxGeometry as="geometry" x="10" y="82" width="200" height="25" />
+        </mxCell>
+        <mxCell id="Attendance" value="Attendance" style="swimlane;html=0;startSize=44;collapsible=0;strokeWidth=1.5;strokeColor=#106D60;fillColor=#106D60;swimlaneFillColor=#F1FAF7;fontColor=#FFFFFF;fontSize=18;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="670" y="197" width="260" height="206" />
+        </mxCell>
+        <mxCell id="Attendance0" value="- id : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Attendance" vertex="1">
+          <mxGeometry as="geometry" x="10" y="54" width="240" height="25" />
+        </mxCell>
+        <mxCell id="Attendance1" value="- studentId : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Attendance" vertex="1">
+          <mxGeometry as="geometry" x="10" y="82" width="240" height="25" />
+        </mxCell>
+        <mxCell id="Attendance2" value="- courseId : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Attendance" vertex="1">
+          <mxGeometry as="geometry" x="10" y="110" width="240" height="25" />
+        </mxCell>
+        <mxCell id="Attendance3" value="- date : LocalDate" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Attendance" vertex="1">
+          <mxGeometry as="geometry" x="10" y="138" width="240" height="25" />
+        </mxCell>
+        <mxCell id="Attendance4" value="- status : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Attendance" vertex="1">
+          <mxGeometry as="geometry" x="10" y="166" width="240" height="25" />
+        </mxCell>
+        <mxCell id="enrol" style="endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#52667D;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" edge="1" source="Student" target="Attendance">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="enrola" value="1" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontStyle=1;fontColor=#17344E;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="430" y="267" width="44" height="26" />
+        </mxCell>
+        <mxCell id="enrolb" value="0..*" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontStyle=1;fontColor=#17344E;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="626" y="267" width="44" height="26" />
+        </mxCell>
+        <mxCell id="rules" value="One record per student, course and date. Each record is either present or absent." style="rounded=1;arcSize=12;html=0;fillColor=#F0F5F9;strokeColor=none;align=left;spacingLeft=16;fontSize=16;fontColor=#24405B;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="60" y="452" width="1040" height="56" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="all" name="Full model">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1160" pageHeight="560" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lab" value="LAB 7    /    UML CLASS DIAGRAM" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=13;fontStyle=1;fontColor=#106D60;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="60" y="36" width="960" height="22" />
+        </mxCell>
+        <mxCell id="title" value="Course attendance" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=32;fontStyle=1;fontColor=#153452;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="60" y="66" width="1000" height="50" />
+        </mxCell>
+        <mxCell id="subtitle" value="Each record belongs to one student and one course." style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=17;fontStyle=0;fontColor=#38506A;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="60" y="119" width="1030" height="30" />
+        </mxCell>
+        <mxCell id="Student" value="Student" style="swimlane;html=0;startSize=44;collapsible=0;strokeWidth=1.5;strokeColor=#234877;fillColor=#234877;swimlaneFillColor=#F3F7FF;fontColor=#FFFFFF;fontSize=18;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="60" y="239" width="220" height="122" />
+        </mxCell>
+        <mxCell id="Student0" value="- id : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Student" vertex="1">
+          <mxGeometry as="geometry" x="10" y="54" width="200" height="25" />
+        </mxCell>
+        <mxCell id="Student1" value="- name : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Student" vertex="1">
+          <mxGeometry as="geometry" x="10" y="82" width="200" height="25" />
+        </mxCell>
+        <mxCell id="Attendance" value="Attendance" style="swimlane;html=0;startSize=44;collapsible=0;strokeWidth=1.5;strokeColor=#106D60;fillColor=#106D60;swimlaneFillColor=#F1FAF7;fontColor=#FFFFFF;fontSize=18;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="440" y="197" width="260" height="206" />
+        </mxCell>
+        <mxCell id="Attendance0" value="- id : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Attendance" vertex="1">
+          <mxGeometry as="geometry" x="10" y="54" width="240" height="25" />
+        </mxCell>
+        <mxCell id="Attendance1" value="- studentId : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Attendance" vertex="1">
+          <mxGeometry as="geometry" x="10" y="82" width="240" height="25" />
+        </mxCell>
+        <mxCell id="Attendance2" value="- courseId : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Attendance" vertex="1">
+          <mxGeometry as="geometry" x="10" y="110" width="240" height="25" />
+        </mxCell>
+        <mxCell id="Attendance3" value="- date : LocalDate" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Attendance" vertex="1">
+          <mxGeometry as="geometry" x="10" y="138" width="240" height="25" />
+        </mxCell>
+        <mxCell id="Attendance4" value="- status : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Attendance" vertex="1">
+          <mxGeometry as="geometry" x="10" y="166" width="240" height="25" />
+        </mxCell>
+        <mxCell id="enrol" style="endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#52667D;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" edge="1" source="Student" target="Attendance">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="enrola" value="1" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontStyle=1;fontColor=#17344E;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="280" y="267" width="44" height="26" />
+        </mxCell>
+        <mxCell id="enrolb" value="0..*" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontStyle=1;fontColor=#17344E;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="396" y="267" width="44" height="26" />
+        </mxCell>
+        <mxCell id="Course" value="Course" style="swimlane;html=0;startSize=44;collapsible=0;strokeWidth=1.5;strokeColor=#59488E;fillColor=#59488E;swimlaneFillColor=#F8F6FF;fontColor=#FFFFFF;fontSize=18;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="860" y="225" width="240" height="150" />
+        </mxCell>
+        <mxCell id="Course0" value="- id : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Course" vertex="1">
+          <mxGeometry as="geometry" x="10" y="54" width="220" height="25" />
+        </mxCell>
+        <mxCell id="Course1" value="- name : String" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Course" vertex="1">
+          <mxGeometry as="geometry" x="10" y="82" width="220" height="25" />
+        </mxCell>
+        <mxCell id="Course2" value="- absenceLimit : Integer = 25" style="text;html=0;align=left;strokeColor=none;fillColor=none;fontSize=15;fontColor=#16324A;movable=0;" parent="Course" vertex="1">
+          <mxGeometry as="geometry" x="10" y="110" width="220" height="25" />
+        </mxCell>
+        <mxCell id="course" style="endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#52667D;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" edge="1" source="Attendance" target="Course">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="coursea" value="0..*" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontStyle=1;fontColor=#17344E;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="700" y="267" width="44" height="26" />
+        </mxCell>
+        <mxCell id="courseb" value="1" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontStyle=1;fontColor=#17344E;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="816" y="267" width="44" height="26" />
+        </mxCell>
+        <mxCell id="rules" value="Absence percentage must exceed the course limit for a student to be barred." style="rounded=1;arcSize=12;html=0;fillColor=#F0F5F9;strokeColor=none;align=left;spacingLeft=16;fontSize=16;fontColor=#24405B;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="60" y="452" width="1040" height="56" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
