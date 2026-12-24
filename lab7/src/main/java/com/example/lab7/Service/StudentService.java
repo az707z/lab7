@@ -100,7 +100,6 @@ public class StudentService {
         if (course == null || total == 0) {
             return null;
         }
-        // Missing the next class adds one absence and one class.
         double newPercentage = (absent + 1) * 100.0 / (total + 1);
         return newPercentage <= course.getAbsenceLimit();
     }
